@@ -7,9 +7,10 @@
 ## Branches
 - `main`: reference scaffold for Minecraft 1.21.1
 - `mc/1.20.1`: Minecraft 1.20.1, Java 17
+- `mc/1.20.4`: Minecraft 1.20.4, Java 17
 
 ## Requirements
-- Minecraft 1.20.1 (this branch)
+- Minecraft 1.20.4 (this branch)
 - Fabric Loader 0.15 or newer
 - Fabric API
 - GeckoLib (version matching the Minecraft version)
