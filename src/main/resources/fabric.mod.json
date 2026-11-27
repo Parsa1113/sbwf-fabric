@@ -3,7 +3,7 @@
   "id": "sbwf",
   "version": "${version}",
   "name": "SBWF",
-  "description": "Original weapons mod built with GeckoLib on Fabric.",
+  "description": "SBWF adds animated, original firearms to Minecraft Fabric, powered by GeckoLib for smooth, data-driven weapon animations. Built for Minecraft 1.20.1.",
   "authors": [],
   "license": "All-Rights-Reserved",
   "environment": "*",
